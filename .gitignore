@@ -1,0 +1,15 @@
+# User-specific files
+*.suo
+*.user
+.vs/
+Properties/launchSettings.json
+
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# Rider temporary files
+.idea/
+
+# Environment-specific settings
+appsettings.Development.json

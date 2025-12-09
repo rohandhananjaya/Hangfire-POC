@@ -1,0 +1,6 @@
+@Hangfire_POC_HostAddress = http://localhost:5221
+
+GET {{Hangfire_POC_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
